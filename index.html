@@ -3,158 +3,231 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Service Ya – Sanitaria, Pintura, Jardinería, Herrería, Carpintería y Yeso · Tel 092 327 798</title>
-  <meta name="description" content="Service Ya: servicios para el hogar en Uruguay. Sanitaria, pintura, jardinería, herrería, carpintería, yeso y cielorrasos. Presupuesto sin costo por WhatsApp al 092 327 798." />
-  <meta name="theme-color" content="#0b7fd6" />
+  <title>Service Ya | Sanitaria, Pintura, Jardinería, Herrería, Carpintería y Yeso</title>
+  <meta name="description" content="Service Ya: mantenimiento y reformas para el hogar en Uruguay. Sanitaria, pintura, jardinería, herrería, carpintería, yeso y cielorrasos. Presupuesto sin costo: 092 327 798." />
+  <meta name="theme-color" content="#0e2338" />
+  <meta property="og:title" content="Service Ya | Servicios para el hogar" />
+  <meta property="og:description" content="Sanitaria, pintura, jardinería, herrería, carpintería, yeso y cielorrasos. Presupuesto sin costo." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e2338'/%3E%3Cpath d='M8 16l8-6 8 6v8H8z' fill='none' stroke='%23e9a23b' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root{
-      --azul:#0b7fd6;
-      --azul-osc:#075a99;
-      --naranja:#f28c18;
-      --verde:#1faa53;
-      --fondo:#f3f7fb;
-      --texto:#1d2733;
-      --suave:#5b6878;
-      --borde:#e1e8f0;
-      --radio:16px;
-      --sombra:0 10px 30px rgba(16,42,72,.10);
+      --marino:#0e2338;
+      --marino-2:#163352;
+      --acento:#e9a23b;
+      --acento-osc:#c9821c;
+      --wa:#1fa855;
+      --fondo:#f5f7fa;
+      --texto:#14202e;
+      --suave:#5d6b7b;
+      --borde:#e3e8ee;
+      --radio:14px;
+      --sombra:0 1px 2px rgba(14,35,56,.06),0 12px 32px rgba(14,35,56,.08);
     }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
-    body{margin:0;font-family:'Nunito Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.55}
+    body{margin:0;font-family:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
     a{color:inherit;text-decoration:none}
-    img,svg{display:block}
-    .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+    svg{display:block}
+    .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+    section{scroll-margin-top:84px}
 
     /* Botones */
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;font-size:14px;border:2px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
-    .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
-    .btn svg{width:20px;height:20px;flex:none}
-    .btn-wa{background:var(--verde);color:#fff}
-    .btn-tel{background:#fff;color:var(--azul-osc)}
-    .btn-naranja{background:var(--naranja);color:#fff}
-    .btn-azul{background:var(--azul);color:#fff}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 26px;border-radius:10px;font-weight:700;font-size:15px;border:1.5px solid transparent;cursor:pointer;font-family:inherit;transition:background .15s,border-color .15s,transform .15s;white-space:nowrap}
+    .btn:active{transform:translateY(1px)}
+    .btn svg{width:19px;height:19px;flex:none}
+    .btn-acento{background:var(--acento);color:var(--marino)}
+    .btn-acento:hover{background:#f2b04f}
+    .btn-wa{background:var(--wa);color:#fff}
+    .btn-wa:hover{background:#199148}
+    .btn-linea{border-color:rgba(255,255,255,.35);color:#fff}
+    .btn-linea:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+    .btn-marino{background:var(--marino);color:#fff}
+    .btn-marino:hover{background:var(--marino-2)}
+
+    /* Barra superior */
+    .topbar{background:#0a1a2a;color:#aebccb;font-size:13px}
+    .topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:38px;gap:16px}
+    .topbar span{display:inline-flex;align-items:center;gap:7px}
+    .topbar svg{width:14px;height:14px;color:var(--acento)}
 
     /* Encabezado */
-    header{position:absolute;top:0;left:0;right:0;z-index:20;color:#fff}
-    header.fijo{position:fixed;background:rgba(7,40,72,.96);box-shadow:0 2px 12px rgba(0,0,0,.2)}
-    .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
-    .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px}
-    .logo-marca{width:40px;height:40px;border-radius:12px;background:#fff;color:var(--azul);display:grid;place-items:center}
-    .logo-marca svg{width:24px;height:24px}
-    .menu{display:flex;gap:26px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.6px}
-    .menu a{opacity:.92;padding:6px 0;border-bottom:2px solid transparent}
-    .menu a:hover{opacity:1;border-color:var(--naranja)}
-    .hamb{display:none;background:rgba(255,255,255,.15);border:0;color:#fff;width:44px;height:44px;border-radius:50%;cursor:pointer}
-    .hamb svg{width:24px;height:24px;margin:auto}
+    header{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--borde)}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+    .logo{display:flex;align-items:center;gap:11px}
+    .logo-marca{width:40px;height:40px;border-radius:10px;background:var(--marino);display:grid;place-items:center}
+    .logo-marca svg{width:22px;height:22px;color:var(--acento)}
+    .logo b{display:block;font-size:19px;letter-spacing:-.3px;line-height:1.1}
+    .logo small{display:block;font-size:11.5px;color:var(--suave);font-weight:600;letter-spacing:.4px;text-transform:uppercase}
+    .menu{display:flex;gap:30px;font-weight:600;font-size:15px;color:#33414f}
+    .menu a:hover{color:var(--marino)}
+    .nav-der{display:flex;align-items:center;gap:18px}
+    .tel{display:flex;align-items:center;gap:10px;font-weight:700}
+    .tel i{width:38px;height:38px;border-radius:50%;background:#fdf3e3;color:var(--acento-osc);display:grid;place-items:center}
+    .tel i svg{width:17px;height:17px}
+    .tel small{display:block;font-size:11.5px;color:var(--suave);font-weight:600}
+    .nav .btn{height:44px;padding:0 18px;font-size:14px}
+    .hamb{display:none;background:none;border:1px solid var(--borde);width:44px;height:44px;border-radius:10px;cursor:pointer;color:var(--marino)}
+    .hamb svg{width:22px;height:22px;margin:auto}
 
     /* Portada */
-    .portada{position:relative;color:#fff;text-align:center;padding:150px 0 140px;overflow:hidden;
-      background:
-        linear-gradient(160deg,rgba(6,38,70,.92),rgba(11,127,214,.82)),
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.10' stroke-width='2'%3E%3Cpath d='M20 30h30M35 15v30'/%3E%3Ccircle cx='90' cy='30' r='12'/%3E%3Cpath d='M15 95l25-25 8 8-25 25z'/%3E%3Cpath d='M75 80h30v25H75z'/%3E%3C/g%3E%3C/svg%3E");}
-    .portada h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:0 0 14px;font-weight:800}
-    .portada .sub{font-size:clamp(17px,2.4vw,21px);margin:0 auto 8px;max-width:720px;opacity:.95}
-    .portada .rubros{font-size:clamp(15px,2vw,18px);opacity:.85;margin:0 0 30px}
-    .portada .acciones{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
-    .sellos{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px;font-size:14px}
-    .sellos span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:7px 14px;border-radius:999px}
+    .portada{background:var(--marino);color:#fff;position:relative;overflow:hidden}
+    .portada::before{content:"";position:absolute;inset:0;background:
+      radial-gradient(700px 420px at 85% 20%,rgba(233,162,59,.16),transparent 70%),
+      linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px,
+      linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px;}
+    .portada .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding-top:80px;padding-bottom:88px}
+    .etiqueta{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--acento)}
+    .etiqueta::before{content:"";width:26px;height:2px;background:var(--acento)}
+    .portada h1{font-size:clamp(36px,5.2vw,56px);line-height:1.08;letter-spacing:-1.2px;margin:18px 0 20px;font-weight:800}
+    .portada h1 em{font-style:normal;color:var(--acento)}
+    .portada .lead{font-size:18px;color:#c3d0dd;max-width:540px;margin:0 0 34px}
+    .portada .acciones{display:flex;gap:14px;flex-wrap:wrap}
+    .garantias{display:flex;gap:28px;flex-wrap:wrap;margin-top:40px;padding-top:28px;border-top:1px solid rgba(255,255,255,.12)}
+    .garantias div{display:flex;align-items:center;gap:10px;font-size:14.5px;color:#d6e0ea;font-weight:600}
+    .garantias svg{width:20px;height:20px;color:var(--acento)}
+
+    /* Formulario */
+    .form{background:#fff;color:var(--texto);border-radius:18px;padding:30px;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+    .form h2{margin:0 0 4px;font-size:22px;letter-spacing:-.3px}
+    .form p{margin:0 0 22px;color:var(--suave);font-size:14.5px}
+    .campo{margin-bottom:14px}
+    .campo label{display:block;font-size:13px;font-weight:700;margin-bottom:6px;color:#33414f}
+    .campo input,.campo select,.campo textarea{width:100%;font:inherit;font-size:15px;padding:12px 14px;border:1.5px solid var(--borde);border-radius:10px;background:#fbfcfd;color:var(--texto);outline:none;transition:border-color .15s}
+    .campo textarea{resize:vertical;min-height:84px}
+    .campo input:focus,.campo select:focus,.campo textarea:focus{border-color:var(--acento);background:#fff}
+    .form .btn{width:100%;margin-top:6px}
+    .form .nota{margin:12px 0 0;font-size:12.5px;text-align:center;color:var(--suave)}
+
+    /* Franja de rubros */
+    .franja{background:var(--fondo);border-bottom:1px solid var(--borde)}
+    .franja .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;padding-top:22px;padding-bottom:22px;font-weight:700;color:#475564;font-size:14.5px}
+    .franja span{display:inline-flex;align-items:center;gap:9px}
+    .franja span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--acento)}
+
+    /* Títulos */
+    .bloque{padding:96px 0}
+    .bloque.gris{background:var(--fondo)}
+    .cabeza{max-width:640px;margin-bottom:52px}
+    .cabeza.centro{margin-left:auto;margin-right:auto;text-align:center}
+    .cabeza.centro .etiqueta::after{content:"";width:26px;height:2px;background:var(--acento)}
+    .cabeza h2{font-size:clamp(30px,3.6vw,42px);line-height:1.15;letter-spacing:-.8px;margin:14px 0 14px}
+    .cabeza p{color:var(--suave);font-size:17px;margin:0}
 
     /* Servicios */
-    .servicios{background:var(--fondo);padding:0 0 80px}
-    .grilla{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;transform:translateY(-60px);margin-bottom:-30px}
-    .tarjeta{background:#fff;border-radius:var(--radio);box-shadow:var(--sombra);padding:58px 22px 26px;text-align:center;position:relative;margin-top:44px;display:flex;flex-direction:column}
-    .icono{position:absolute;top:-44px;left:50%;transform:translateX(-50%);width:88px;height:88px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(11,127,214,.35)}
-    .icono svg{width:42px;height:42px}
-    .tarjeta h3{margin:0 0 8px;font-size:17px;text-transform:uppercase;letter-spacing:1px}
-    .tarjeta p{margin:0 0 16px;color:var(--suave);font-size:15px;flex:1}
-    .tarjeta a{color:var(--azul);font-weight:800;font-size:14px}
-    .tarjeta a:hover{text-decoration:underline}
-    .tarjeta.destacada{background:var(--azul);color:#fff}
-    .tarjeta.destacada .icono{background:var(--naranja);box-shadow:0 10px 24px rgba(242,140,24,.4)}
-    .tarjeta.destacada p{color:rgba(255,255,255,.9)}
-    .tarjeta.destacada a{color:#fff}
+    .grilla{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .serv{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:30px;display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s,transform .2s}
+    .serv:hover{border-color:transparent;box-shadow:var(--sombra);transform:translateY(-3px)}
+    .serv .ico{width:52px;height:52px;border-radius:12px;background:#eef3f8;color:var(--marino);display:grid;place-items:center;margin-bottom:22px;transition:background .2s,color .2s}
+    .serv:hover .ico{background:var(--marino);color:var(--acento)}
+    .serv .ico svg{width:26px;height:26px}
+    .serv h3{margin:0 0 8px;font-size:20px;letter-spacing:-.3px}
+    .serv p{margin:0 0 18px;color:var(--suave);font-size:15px}
+    .serv ul{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:7px;font-size:14.5px;color:#3a4856;flex:1}
+    .serv li{display:flex;gap:9px;align-items:flex-start}
+    .serv li::before{content:"";flex:none;width:16px;height:16px;margin-top:4px;background:var(--acento);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/contain no-repeat}
+    .serv .link{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14.5px;color:var(--marino);border-top:1px solid var(--borde);padding-top:18px}
+    .serv .link svg{width:16px;height:16px;transition:transform .2s}
+    .serv:hover .link svg{transform:translateX(4px)}
+    .serv{padding:0;overflow:hidden}
+    .serv .mini{display:block;width:100%;height:auto;aspect-ratio:5/3;object-fit:cover;border-bottom:1px solid var(--borde);transition:transform .4s}
+    .serv:hover .mini{transform:scale(1.04)}
+    .serv .cuerpo{padding:26px 28px 28px;display:flex;flex-direction:column;flex:1;background:#fff;position:relative}
+    .serv.urgente{background:var(--marino);border-color:var(--marino);color:#fff}
+    .serv.urgente .ico{background:rgba(233,162,59,.15);color:var(--acento)}
+    .serv.urgente p,.serv.urgente ul{color:#c3d0dd}
+    .serv.urgente .link{color:var(--acento);border-color:rgba(255,255,255,.12)}
 
-    /* Secciones genéricas */
-    section{scroll-margin-top:80px}
-    .titulo{text-align:center;margin-bottom:40px}
-    .titulo small{display:block;color:var(--naranja);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:13px;margin-bottom:6px}
-    .titulo h2{font-size:clamp(28px,4vw,40px);margin:0 0 8px;line-height:1.15}
-    .titulo p{color:var(--suave);margin:0 auto;max-width:640px}
+    /* Ventajas */
+    .ventajas{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+    .ventajas-lista{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .ventaja{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:26px}
+    .ventaja svg{width:28px;height:28px;color:var(--acento-osc);margin-bottom:16px}
+    .ventaja h3{margin:0 0 6px;font-size:17px}
+    .ventaja p{margin:0;color:var(--suave);font-size:14.5px}
 
-    /* Por qué */
-    .porque{padding:80px 0}
-    .porque-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
-    .porque h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0 0 14px}
-    .porque .lead{color:var(--suave);margin:0 0 24px}
-    .lista{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:12px}
-    .lista li{display:flex;gap:12px;align-items:flex-start}
-    .lista li::before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;background:#e3f1fc;color:var(--azul);font-weight:800;display:grid;place-items:center;font-size:14px}
-    .numeros{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-    .numero{background:var(--fondo);border-radius:var(--radio);padding:28px;text-align:center}
-    .numero b{display:block;font-size:40px;color:var(--azul);line-height:1}
-    .numero span{color:var(--suave);font-size:15px}
-
-    /* Cómo trabajamos */
-    .pasos{background:var(--fondo);padding:80px 0}
-    .pasos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:paso}
-    .paso{background:#fff;border-radius:var(--radio);padding:28px;box-shadow:var(--sombra);counter-increment:paso}
-    .paso::before{content:counter(paso);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--naranja);color:#fff;font-weight:800;font-size:20px;margin-bottom:14px}
-    .paso h3{margin:0 0 6px}
+    /* Proceso */
+    .proceso{display:grid;grid-template-columns:repeat(3,1fr);gap:0;counter-reset:p;position:relative}
+    .paso{padding:0 28px;position:relative;counter-increment:p}
+    .paso:not(:last-child)::after{content:"";position:absolute;top:27px;left:calc(28px + 56px + 14px);right:14px;height:1px;background:var(--borde)}
+    .paso b{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;border:1.5px solid var(--acento);color:var(--acento-osc);font-size:18px;margin-bottom:22px;background:#fff}
+    .paso b::before{content:"0" counter(p)}
+    .paso h3{margin:0 0 8px;font-size:19px}
     .paso p{margin:0;color:var(--suave)}
 
     /* Preguntas */
-    .faq{padding:80px 0}
-    .faq-lista{max-width:800px;margin:0 auto;display:grid;gap:12px}
-    details{border:1px solid var(--borde);border-radius:12px;padding:0 20px;background:#fff}
-    details[open]{box-shadow:var(--sombra)}
-    summary{cursor:pointer;font-weight:800;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+    .faq{max-width:820px;margin:0 auto;border-top:1px solid var(--borde)}
+    details{border-bottom:1px solid var(--borde)}
+    summary{cursor:pointer;font-weight:700;font-size:17px;padding:24px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px}
     summary::-webkit-details-marker{display:none}
-    summary::after{content:"+";color:var(--azul);font-size:22px;line-height:1}
-    details[open] summary::after{content:"–"}
-    details p{margin:0 0 18px;color:var(--suave)}
+    summary::after{content:"";flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--borde);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230e2338' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/14px no-repeat;transition:transform .2s}
+    details[open] summary::after{transform:rotate(45deg);border-color:var(--acento)}
+    details p{margin:-8px 0 24px;color:var(--suave);max-width:700px}
 
-    /* Banda final */
-    .banda{background:linear-gradient(135deg,var(--azul-osc),var(--azul));color:#fff;padding:60px 0;text-align:center}
-    .banda h2{font-size:clamp(26px,4vw,36px);margin:0 0 8px}
-    .banda p{margin:0 0 26px;opacity:.9}
-    .banda .acciones{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+    /* Llamado final */
+    .final{background:var(--marino);color:#fff;border-radius:22px;padding:56px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;position:relative;overflow:hidden}
+    .final::before{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;background:radial-gradient(rgba(233,162,59,.25),transparent 70%)}
+    .final h2{margin:0 0 10px;font-size:clamp(26px,3vw,36px);letter-spacing:-.6px;line-height:1.15}
+    .final p{margin:0;color:#c3d0dd;font-size:17px}
+    .final .acciones{display:flex;gap:14px;flex-wrap:wrap;position:relative}
 
-    footer{background:#0a1f33;color:#b9c6d3;padding:40px 0 24px;font-size:15px}
-    .pie{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;margin-bottom:24px}
-    footer h4{color:#fff;margin:0 0 10px;font-size:15px;text-transform:uppercase;letter-spacing:1px}
-    footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+    footer{background:#0a1a2a;color:#97a7b8;font-size:14.5px;padding:64px 0 28px;margin-top:96px}
+    .pie{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;margin-bottom:48px}
+    footer .logo b{color:#fff}
+    footer .logo small{color:#7f90a2}
+    footer p{margin:18px 0 0;max-width:320px}
+    footer h4{color:#fff;margin:0 0 16px;font-size:14px;letter-spacing:.4px}
+    footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
     footer a:hover{color:#fff}
-    .copy{border-top:1px solid rgba(255,255,255,.1);padding-top:18px;font-size:13px;text-align:center}
+    .copy{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:#718396}
 
-    /* Botones flotantes */
-    .flotante{position:fixed;bottom:20px;z-index:30;display:flex;align-items:center;gap:10px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-weight:800;color:#fff}
-    .flot-wa{right:20px;background:#25d366;width:62px;height:62px;justify-content:center}
-    .flot-wa svg{width:34px;height:34px}
-    .flot-tel{left:20px;background:#1b2530;padding:6px 20px 6px 6px;display:none}
-    .flot-tel i{width:48px;height:48px;border-radius:50%;background:var(--verde);display:grid;place-items:center}
-    .flot-tel svg{width:24px;height:24px}
+    /* Flotantes */
+    .flot{position:fixed;z-index:50;bottom:22px;right:22px;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.22);transition:transform .2s}
+    .flot:hover{transform:scale(1.06)}
+    .flot svg{width:30px;height:30px}
+    .barra-movil{display:none}
 
-    @media (max-width:1000px){
+    @media (max-width:1040px){
+      .menu{gap:22px}
+      .tel{display:none}
+      .portada .wrap{grid-template-columns:1fr;gap:44px}
+      .form{max-width:560px}
       .grilla{grid-template-columns:repeat(2,1fr)}
-      .porque-grid{grid-template-columns:1fr}
-      .pasos-grid{grid-template-columns:1fr}
+      .ventajas{grid-template-columns:1fr;gap:40px}
       .pie{grid-template-columns:1fr 1fr}
+      .final{grid-template-columns:1fr;padding:44px}
     }
     @media (max-width:760px){
-      .menu{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:#072848;padding:8px 22px 16px}
-      .menu.abierto{display:flex}
-      .menu a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+      .topbar{display:none}
+      .nav{height:66px}
+      .nav .btn{display:none}
       .hamb{display:grid}
-      .portada{padding:120px 0 120px}
-      .grilla{grid-template-columns:1fr}
-      .numeros{grid-template-columns:1fr 1fr}
+      .menu{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--borde);padding:6px 24px 14px;box-shadow:0 12px 24px rgba(14,35,56,.08)}
+      .menu.abierto{display:flex}
+      .menu a{padding:14px 0;border-bottom:1px solid var(--borde)}
+      .menu a:last-child{border:0}
+      .portada .wrap{padding-top:52px;padding-bottom:60px}
+      .portada .acciones{flex-direction:column}
+      .portada .acciones .btn{width:100%}
+      .garantias{gap:14px 22px}
+      .franja .wrap{justify-content:flex-start}
+      .bloque{padding:68px 0}
+      .cabeza{margin-bottom:36px}
+      .grilla,.ventajas-lista{grid-template-columns:1fr}
+      .proceso{grid-template-columns:1fr;gap:34px}
+      .paso{padding:0;display:grid;grid-template-columns:56px 1fr;column-gap:20px}
+      .paso b{grid-row:span 2;margin:0}
+      .paso:not(:last-child)::after{display:none}
+      .final{padding:34px 26px;border-radius:18px}
+      .final .acciones .btn{flex:1}
       .pie{grid-template-columns:1fr}
-      .flot-tel{display:flex}
-      footer{padding-bottom:100px}
+      footer{margin-top:68px;padding-bottom:100px}
+      .flot{display:none}
+      .barra-movil{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--borde);box-shadow:0 -6px 20px rgba(14,35,56,.08);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px}
+      .barra-movil .btn{height:48px;padding:0 12px}
     }
   </style>
 
@@ -163,10 +236,10 @@
     "@context":"https://schema.org",
     "@type":"HomeAndConstructionBusiness",
     "name":"Service Ya",
-    "description":"Servicios para el hogar: sanitaria, pintura, jardinería, herrería, carpintería, yeso y cielorrasos.",
+    "description":"Mantenimiento y reformas para el hogar: sanitaria, pintura, jardinería, herrería, carpintería, yeso y cielorrasos.",
     "telephone":"+59892327798",
     "areaServed":"Uruguay",
-    "priceRange":"$$",
+    "url":"https://eduperez71reps-web.github.io/Service-ya-/",
     "makesOffer":[
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Sanitaria"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Pintura"}},
@@ -182,215 +255,277 @@
     "@context":"https://schema.org",
     "@type":"FAQPage",
     "mainEntity":[
-      {"@type":"Question","name":"¿Qué servicios hacen?","acceptedAnswer":{"@type":"Answer","text":"Sanitaria, pintura, jardinería, herrería, carpintería, yeso y cielorrasos. Un solo contacto para todos los arreglos de tu casa."}},
-      {"@type":"Question","name":"¿Cuánto cuesta el presupuesto?","acceptedAnswer":{"@type":"Answer","text":"El presupuesto es sin costo. Mandanos fotos por WhatsApp y te pasamos un precio; si hace falta, coordinamos una visita."}},
-      {"@type":"Question","name":"¿Atienden urgencias?","acceptedAnswer":{"@type":"Answer","text":"Sí. Para pérdidas de agua, cañerías tapadas o rejas y puertas dañadas damos prioridad y coordinamos lo antes posible."}},
-      {"@type":"Question","name":"¿Los trabajos tienen garantía?","acceptedAnswer":{"@type":"Answer","text":"Sí, todos los trabajos tienen garantía. Si algo no queda bien, volvemos sin costo."}}
+      {"@type":"Question","name":"¿El presupuesto tiene costo?","acceptedAnswer":{"@type":"Answer","text":"No. El presupuesto es sin costo. Con fotos por WhatsApp podemos cotizar la mayoría de los trabajos; si hace falta, coordinamos una visita."}},
+      {"@type":"Question","name":"¿Puedo contratar varios servicios a la vez?","acceptedAnswer":{"@type":"Answer","text":"Sí. Podemos combinar sanitaria, pintura, carpintería, herrería, yeso y jardinería en un mismo trabajo, con un único presupuesto y un solo responsable."}},
+      {"@type":"Question","name":"¿Atienden urgencias?","acceptedAnswer":{"@type":"Answer","text":"Sí. Pérdidas de agua, desagües tapados o aberturas dañadas se atienden con prioridad, coordinando lo antes posible."}},
+      {"@type":"Question","name":"¿Los trabajos tienen garantía?","acceptedAnswer":{"@type":"Answer","text":"Sí. Todos los trabajos tienen garantía. Si algo no queda como se acordó, volvemos a resolverlo."}},
+      {"@type":"Question","name":"¿Los materiales están incluidos?","acceptedAnswer":{"@type":"Answer","text":"Depende del trabajo. En el presupuesto detallamos mano de obra y materiales por separado para que sepas exactamente qué estás pagando."}}
     ]
   }
   </script>
 </head>
 <body>
 
-  <header id="cabecera">
+  <div class="topbar">
+    <div class="wrap">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Lunes a sábado · Coordinación por WhatsApp</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Servicio a domicilio</span>
+    </div>
+  </div>
+
+  <header>
     <div class="wrap nav">
-      <a class="logo" href="#inicio">
-        <span class="logo-marca" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
-        </span>
-        Service Ya
+      <a class="logo" href="#inicio" aria-label="Service Ya, inicio">
+        <span class="logo-marca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span>
+        <span><b>Service Ya</b><small>Servicios para el hogar</small></span>
       </a>
-      <button class="hamb" aria-label="Abrir menú" onclick="document.getElementById('menu').classList.toggle('abierto')">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
-      <nav class="menu" id="menu" onclick="this.classList.remove('abierto')">
-        <a href="#inicio">Inicio</a>
+      <nav class="menu" id="menu">
         <a href="#servicios">Servicios</a>
-        <a href="#nosotros">Nosotros</a>
+        <a href="#por-que">Por qué elegirnos</a>
+        <a href="#proceso">Cómo trabajamos</a>
         <a href="#preguntas">Preguntas</a>
-        <a href="#contacto">Contacto</a>
       </nav>
+      <div class="nav-der">
+        <a class="tel" href="tel:+59892327798"><i><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-tel"/></svg></i><span><small>Llamanos</small>092 327 798</span></a>
+        <a class="btn btn-marino" href="#presupuesto">Pedir presupuesto</a>
+        <button class="hamb" aria-label="Abrir menú" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
     </div>
   </header>
 
   <section class="portada" id="inicio">
     <div class="wrap">
-      <h1>Service Ya</h1>
-      <p class="sub">Arreglos y mejoras para tu casa, con un solo llamado.</p>
-      <p class="rubros">Sanitaria · Pintura · Jardinería · Herrería · Carpintería · Yeso y cielorrasos</p>
-      <div class="acciones">
-        <a class="btn btn-wa" href="#" data-wa="Hola, vengo de la web. Quiero pedir un presupuesto.">
-          <svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg> WhatsApp
-        </a>
-        <a class="btn btn-tel" href="tel:+59892327798">
-          <svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-tel"/></svg> 092 327 798
-        </a>
-      </div>
-      <div class="sellos">
-        <span>✔ Presupuesto sin costo</span>
-        <span>✔ Trabajos con garantía</span>
-        <span>✔ Respuesta en el día</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="servicios" id="servicios">
-    <div class="wrap">
-      <div class="grilla">
-        <article class="tarjeta">
-          <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 15a2.5 2.5 0 0 0 2.5 2.5"/></svg></div>
-          <h3>Sanitaria</h3>
-          <p>Pérdidas de agua, cañerías tapadas, cambio de grifería, calefones, inodoros y cisternas. Instalaciones nuevas de baño y cocina.</p>
-          <a href="#" data-wa="Hola, necesito un SANITARIO para: ">Pedir presupuesto →</a>
-        </article>
-        <article class="tarjeta">
-          <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="14" height="6" rx="1.5"/><path d="M17 6h3v5h-8v3"/><rect x="10.5" y="14" width="3" height="7" rx="1"/></svg></div>
-          <h3>Pintura</h3>
-          <p>Interiores y exteriores, fachadas, rejas y aberturas. Tratamiento de humedad, enduido e impermeabilización de techos.</p>
-          <a href="#" data-wa="Hola, necesito PINTURA para: ">Pedir presupuesto →</a>
-        </article>
-        <article class="tarjeta">
-          <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 11C12 6 8 4 4 4c0 4 2 7 8 7z"/><path d="M12 14c0-4 3-6 7-6 0 3-2 6-7 6z"/><path d="M6 21h12"/></svg></div>
-          <h3>Jardinería</h3>
-          <p>Corte de pasto, poda de árboles y cercos, limpieza de terrenos, colocación de césped y mantenimiento mensual.</p>
-          <a href="#" data-wa="Hola, necesito JARDINERÍA para: ">Pedir presupuesto →</a>
-        </article>
-        <article class="tarjeta">
-          <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v18M10 3v18M16 3v18"/><path d="M2 7h20M2 17h20"/><path d="M20 3v18"/></svg></div>
-          <h3>Herrería</h3>
-          <p>Rejas, portones, barandas y escaleras. Trabajos de soldadura, reparaciones y piezas a medida en hierro.</p>
-          <a href="#" data-wa="Hola, necesito HERRERÍA para: ">Pedir presupuesto →</a>
-        </article>
-        <article class="tarjeta">
-          <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4l6 6-3 3-6-6z"/><path d="M11 7L3 15v6h6l8-8"/><path d="M7 21v-4H3"/></svg></div>
-          <h3>Carpintería</h3>
-          <p>Muebles a medida, placares, estantes, puertas y ventanas de madera. Reparación, ajuste y colocación de herrajes.</p>
-          <a href="#" data-wa="Hola, necesito CARPINTERÍA para: ">Pedir presupuesto →</a>
-        </article>
-        <article class="tarjeta">
-          <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10l9-6 9 6v11"/><path d="M3 10h18"/><path d="M7 14h10M7 17.5h10"/></svg></div>
-          <h3>Yeso y cielorrasos</h3>
-          <p>Cielorrasos de yeso y placa, tabiques de steel framing, molduras, nichos y reparación de fisuras y techos dañados.</p>
-          <a href="#" data-wa="Hola, necesito YESO / CIELORRASO para: ">Pedir presupuesto →</a>
-        </article>
-        <article class="tarjeta destacada">
-          <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></div>
-          <h3>Urgencias</h3>
-          <p>¿Se rompió un caño, se tapó el baño o quedó una reja floja? Escribinos y lo atendemos con prioridad.</p>
-          <a href="#" data-wa="Hola, tengo una URGENCIA: ">Escribir ahora →</a>
-        </article>
-        <article class="tarjeta">
-          <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9 15l2 2 4-4"/></svg></div>
-          <h3>Mantenimiento</h3>
-          <p>Combiná varios rubros en una sola visita y dejá tu casa al día. Ideal para mudanzas y alquileres.</p>
-          <a href="#" data-wa="Hola, quiero un MANTENIMIENTO general que incluya: ">Pedir presupuesto →</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="porque" id="nosotros">
-    <div class="wrap porque-grid">
       <div>
-        <div class="titulo" style="text-align:left;margin-bottom:0"><small>Por qué Service Ya</small></div>
-        <h2>Todo lo que tu casa necesita, en las mismas manos.</h2>
-        <p class="lead">Nos ocupamos del arreglo de punta a punta: vamos, resolvemos y dejamos limpio. Sin tener que llamar a cinco personas distintas.</p>
-        <ul class="lista">
-          <li>Presupuesto sin costo, por WhatsApp con fotos o con visita.</li>
-          <li>Precio claro antes de empezar, sin sorpresas.</li>
-          <li>Puntualidad y trabajo prolijo.</li>
-          <li>Garantía en todos los trabajos.</li>
-        </ul>
-        <a class="btn btn-naranja" href="tel:+59892327798">Llamanos</a>
+        <span class="etiqueta">Mantenimiento y reformas</span>
+        <h1>Tu casa en buenas manos, <em>de principio a fin.</em></h1>
+        <p class="lead">Sanitaria, pintura, jardinería, herrería, carpintería, yeso y cielorrasos. Un solo equipo, un solo presupuesto y trabajos terminados como corresponde.</p>
+        <div class="acciones">
+          <a class="btn btn-acento" href="#presupuesto">Solicitar presupuesto</a>
+          <a class="btn btn-linea" href="tel:+59892327798"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-tel"/></svg>092 327 798</a>
+        </div>
+        <div class="garantias">
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>Presupuesto sin costo</div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Trabajos con garantía</div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Atención de urgencias</div>
+        </div>
       </div>
-      <div class="numeros">
-        <div class="numero"><b>7</b><span>rubros en un solo contacto</span></div>
-        <div class="numero"><b>0$</b><span>el presupuesto</span></div>
-        <div class="numero"><b>24 h</b><span>para responderte</span></div>
-        <div class="numero"><b>100%</b><span>trabajos con garantía</span></div>
+
+      <form class="form" id="presupuesto" onsubmit="return enviar(event)">
+        <h2>Pedí tu presupuesto</h2>
+        <p>Completá los datos y te respondemos por WhatsApp.</p>
+        <div class="campo">
+          <label for="f-serv">Servicio</label>
+          <select id="f-serv" required>
+            <option value="" disabled selected>Elegí un servicio</option>
+            <option>Sanitaria</option>
+            <option>Pintura</option>
+            <option>Jardinería</option>
+            <option>Herrería</option>
+            <option>Carpintería</option>
+            <option>Yeso y cielorrasos</option>
+            <option>Varios servicios</option>
+            <option>Urgencia</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="f-zona">Barrio o localidad</label>
+          <input id="f-zona" type="text" placeholder="Ej.: Pocitos, Montevideo" required />
+        </div>
+        <div class="campo">
+          <label for="f-desc">¿Qué necesitás?</label>
+          <textarea id="f-desc" placeholder="Contanos brevemente el trabajo"></textarea>
+        </div>
+        <button class="btn btn-wa" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
+        <p class="nota">Si podés, adjuntá fotos en el chat para cotizar más rápido.</p>
+      </form>
+    </div>
+  </section>
+
+  <div class="franja">
+    <div class="wrap">
+      <span>Sanitaria</span><span>Pintura</span><span>Jardinería</span><span>Herrería</span><span>Carpintería</span><span>Yeso y cielorrasos</span>
+    </div>
+  </div>
+
+  <section class="bloque" id="servicios">
+    <div class="wrap">
+      <div class="cabeza">
+        <span class="etiqueta">Servicios</span>
+        <h2>Todo lo que tu hogar necesita, con un solo contacto.</h2>
+        <p>Trabajos de mantenimiento, reparación y reforma, realizados por personal con oficio y con un presupuesto claro antes de empezar.</p>
+      </div>
+      <div class="grilla">
+        <article class="serv">
+          <img class="mini" src="img/sanitaria.svg" alt="Ilustración de sanitaria" width="400" height="240" loading="lazy" />
+          <div class="cuerpo">
+          <h3>Sanitaria</h3>
+          <p>Reparaciones e instalaciones de agua y desagüe.</p>
+          <ul><li>Pérdidas y filtraciones</li><li>Desobstrucciones</li><li>Grifería, calefones y cisternas</li><li>Baños y cocinas completos</li></ul>
+          <a class="link" href="#" data-serv="Sanitaria">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+        <article class="serv">
+          <img class="mini" src="img/pintura.svg" alt="Ilustración de pintura" width="400" height="240" loading="lazy" />
+          <div class="cuerpo">
+          <h3>Pintura</h3>
+          <p>Terminaciones prolijas en interior y exterior.</p>
+          <ul><li>Interiores y fachadas</li><li>Tratamiento de humedad</li><li>Impermeabilización de techos</li><li>Rejas y aberturas</li></ul>
+          <a class="link" href="#" data-serv="Pintura">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+        <article class="serv">
+          <img class="mini" src="img/jardineria.svg" alt="Ilustración de jardinería" width="400" height="240" loading="lazy" />
+          <div class="cuerpo">
+          <h3>Jardinería</h3>
+          <p>Mantenimiento y puesta a punto de espacios verdes.</p>
+          <ul><li>Corte de pasto</li><li>Poda de árboles y cercos</li><li>Limpieza de terrenos</li><li>Mantenimiento periódico</li></ul>
+          <a class="link" href="#" data-serv="Jardinería">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+        <article class="serv">
+          <img class="mini" src="img/herreria.svg" alt="Ilustración de herrería" width="400" height="240" loading="lazy" />
+          <div class="cuerpo">
+          <h3>Herrería</h3>
+          <p>Fabricación y reparación de estructuras metálicas.</p>
+          <ul><li>Rejas y portones</li><li>Barandas y escaleras</li><li>Soldadura y reparaciones</li><li>Trabajos a medida</li></ul>
+          <a class="link" href="#" data-serv="Herrería">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+        <article class="serv">
+          <img class="mini" src="img/carpinteria.svg" alt="Ilustración de carpintería" width="400" height="240" loading="lazy" />
+          <div class="cuerpo">
+          <h3>Carpintería</h3>
+          <p>Muebles, aberturas y ajustes en madera.</p>
+          <ul><li>Muebles y placares a medida</li><li>Puertas y ventanas</li><li>Estanterías</li><li>Reparación y herrajes</li></ul>
+          <a class="link" href="#" data-serv="Carpintería">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+        <article class="serv">
+          <img class="mini" src="img/yeso.svg" alt="Ilustración de yeso y cielorrasos" width="400" height="240" loading="lazy" />
+          <div class="cuerpo">
+          <h3>Yeso y cielorrasos</h3>
+          <p>Construcción en seco y terminaciones de techo.</p>
+          <ul><li>Cielorrasos de yeso y placa</li><li>Tabiques y divisiones</li><li>Molduras y nichos</li><li>Reparación de fisuras</li></ul>
+          <a class="link" href="#" data-serv="Yeso y cielorrasos">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="pasos">
-    <div class="wrap">
-      <div class="titulo">
-        <small>Así de fácil</small>
-        <h2>¿Cómo trabajamos?</h2>
+  <section class="bloque gris" id="por-que">
+    <div class="wrap ventajas">
+      <div class="cabeza" style="margin-bottom:0">
+        <span class="etiqueta">Por qué elegirnos</span>
+        <h2>Trabajo serio, precio claro y un solo responsable.</h2>
+        <p>Coordinar varios oficios en una casa lleva tiempo. Nosotros nos encargamos de todo: evaluamos, presupuestamos, ejecutamos y entregamos el trabajo terminado.</p>
+        <div style="margin-top:30px"><a class="btn btn-marino" href="#presupuesto">Solicitar presupuesto</a></div>
       </div>
-      <div class="pasos-grid">
-        <div class="paso"><h3>Escribinos</h3><p>Contanos qué necesitás por WhatsApp. Si podés, mandá una foto y tu barrio.</p></div>
-        <div class="paso"><h3>Te pasamos precio</h3><p>Te damos un presupuesto sin costo o coordinamos una visita si hace falta ver el lugar.</p></div>
-        <div class="paso"><h3>Lo resolvemos</h3><p>Vamos el día acordado, hacemos el trabajo y te dejamos todo limpio y funcionando.</p></div>
+      <div class="ventajas-lista">
+        <div class="ventaja">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
+          <h3>Presupuesto detallado</h3>
+          <p>Mano de obra y materiales por separado, sin costos ocultos.</p>
+        </div>
+        <div class="ventaja">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <h3>Puntualidad</h3>
+          <p>Respetamos los horarios y plazos acordados.</p>
+        </div>
+        <div class="ventaja">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg>
+          <h3>Obra limpia</h3>
+          <p>Protegemos tu casa y dejamos todo en orden al terminar.</p>
+        </div>
+        <div class="ventaja">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+          <h3>Garantía</h3>
+          <p>Si algo no queda como se acordó, volvemos a resolverlo.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="faq" id="preguntas">
+  <section class="bloque" id="proceso">
     <div class="wrap">
-      <div class="titulo">
-        <small>Preguntas frecuentes</small>
-        <h2>Lo que más nos preguntan</h2>
+      <div class="cabeza centro">
+        <span class="etiqueta">Cómo trabajamos</span>
+        <h2>Simple, de principio a fin</h2>
       </div>
-      <div class="faq-lista">
-        <details open><summary>🏠 ¿Qué servicios hacen?</summary><p>Sanitaria, pintura, jardinería, herrería, carpintería, yeso y cielorrasos. Un solo contacto para todos los arreglos de tu casa.</p></details>
-        <details><summary>💰 ¿Cuánto cuesta el presupuesto?</summary><p>El presupuesto es sin costo. Mandanos fotos por WhatsApp y te pasamos un precio; si hace falta, coordinamos una visita.</p></details>
-        <details><summary>⏰ ¿Atienden urgencias?</summary><p>Sí. Para pérdidas de agua, cañerías tapadas o rejas y puertas dañadas damos prioridad y coordinamos lo antes posible.</p></details>
-        <details><summary>🛠️ ¿Los trabajos tienen garantía?</summary><p>Sí, todos los trabajos tienen garantía. Si algo no queda bien, volvemos sin costo.</p></details>
+      <div class="proceso">
+        <div class="paso"><b></b><h3>Contacto</h3><p>Nos escribís por WhatsApp o nos llamás. Con fotos y tu barrio alcanza para empezar.</p></div>
+        <div class="paso"><b></b><h3>Presupuesto</h3><p>Te enviamos una cotización clara, o coordinamos una visita si hace falta ver el lugar.</p></div>
+        <div class="paso"><b></b><h3>Ejecución</h3><p>Realizamos el trabajo en la fecha acordada y te lo entregamos terminado y limpio.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="banda" id="contacto">
+  <section class="bloque gris" id="preguntas">
     <div class="wrap">
-      <h2>¿Tenés algo para arreglar?</h2>
-      <p>Escribinos ahora y te respondemos en el día.</p>
+      <div class="cabeza centro">
+        <span class="etiqueta">Preguntas frecuentes</span>
+        <h2>Resolvemos tus dudas</h2>
+      </div>
+      <div class="faq">
+        <details><summary>¿El presupuesto tiene costo?</summary><p>No. El presupuesto es sin costo. Con fotos por WhatsApp podemos cotizar la mayoría de los trabajos; si hace falta, coordinamos una visita.</p></details>
+        <details><summary>¿Puedo contratar varios servicios a la vez?</summary><p>Sí. Podemos combinar sanitaria, pintura, carpintería, herrería, yeso y jardinería en un mismo trabajo, con un único presupuesto y un solo responsable.</p></details>
+        <details><summary>¿Atienden urgencias?</summary><p>Sí. Pérdidas de agua, desagües tapados o aberturas dañadas se atienden con prioridad, coordinando lo antes posible.</p></details>
+        <details><summary>¿Los trabajos tienen garantía?</summary><p>Sí. Todos los trabajos tienen garantía. Si algo no queda como se acordó, volvemos a resolverlo.</p></details>
+        <details><summary>¿Los materiales están incluidos?</summary><p>Depende del trabajo. En el presupuesto detallamos mano de obra y materiales por separado para que sepas exactamente qué estás pagando.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap" style="margin-top:96px">
+    <div class="final">
+      <div>
+        <h2>¿Tenés un trabajo pendiente en casa?</h2>
+        <p>Contanos qué necesitás y te enviamos un presupuesto sin compromiso.</p>
+      </div>
       <div class="acciones">
-        <a class="btn btn-wa" href="#" data-wa="Hola, vengo de la web. Quiero pedir un presupuesto.">
-          <svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg> WhatsApp
-        </a>
-        <a class="btn btn-tel" href="tel:+59892327798">
-          <svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-tel"/></svg> 092 327 798
-        </a>
+        <a class="btn btn-wa" href="#" data-wa="Hola, quisiera pedir un presupuesto."><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>WhatsApp</a>
+        <a class="btn btn-linea" href="tel:+59892327798"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-tel"/></svg>092 327 798</a>
       </div>
     </div>
-  </section>
+  </div>
 
   <footer>
     <div class="wrap">
       <div class="pie">
         <div>
-          <h4>Service Ya</h4>
-          <p style="margin:0">Servicios para el hogar en Uruguay. Sanitaria, pintura, jardinería, herrería, carpintería, yeso y cielorrasos.</p>
+          <a class="logo" href="#inicio">
+            <span class="logo-marca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span>
+            <span><b>Service Ya</b><small>Servicios para el hogar</small></span>
+          </a>
+          <p>Mantenimiento, reparaciones y reformas para tu hogar, con un solo equipo responsable.</p>
         </div>
         <div>
           <h4>Servicios</h4>
-          <ul>
-            <li><a href="#servicios">Sanitaria</a></li>
-            <li><a href="#servicios">Pintura</a></li>
-            <li><a href="#servicios">Jardinería</a></li>
-            <li><a href="#servicios">Herrería</a></li>
-            <li><a href="#servicios">Carpintería</a></li>
-            <li><a href="#servicios">Yeso y cielorrasos</a></li>
-          </ul>
+          <ul><li><a href="#servicios">Sanitaria</a></li><li><a href="#servicios">Pintura</a></li><li><a href="#servicios">Jardinería</a></li></ul>
+        </div>
+        <div>
+          <h4>&nbsp;</h4>
+          <ul><li><a href="#servicios">Herrería</a></li><li><a href="#servicios">Carpintería</a></li><li><a href="#servicios">Yeso y cielorrasos</a></li></ul>
         </div>
         <div>
           <h4>Contacto</h4>
           <ul>
-            <li><a href="tel:+59892327798">📞 092 327 798</a></li>
-            <li><a href="#" data-wa="Hola, vengo de la web.">💬 WhatsApp</a></li>
+            <li><a href="tel:+59892327798">092 327 798</a></li>
+            <li><a href="#" data-wa="Hola, vengo de la web.">WhatsApp</a></li>
+            <li>Lunes a sábado</li>
           </ul>
         </div>
       </div>
-      <div class="copy">© <span id="anio"></span> Service Ya. Todos los derechos reservados.</div>
+      <div class="copy"><span>© <span id="anio"></span> Service Ya. Todos los derechos reservados.</span><span>Uruguay</span></div>
     </div>
   </footer>
 
-  <!-- Botones flotantes -->
-  <a class="flotante flot-tel" href="tel:+59892327798"><i><svg viewBox="0 0 24 24" fill="#fff"><use href="#i-tel"/></svg></i>LLAMAR</a>
-  <a class="flotante flot-wa" href="#" data-wa="Hola, vengo de la web. Quiero pedir un presupuesto." aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><use href="#i-wa"/></svg></a>
+  <a class="flot" href="#" data-wa="Hola, quisiera pedir un presupuesto." aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg></a>
+  <div class="barra-movil">
+    <a class="btn btn-marino" href="tel:+59892327798"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-tel"/></svg>Llamar</a>
+    <a class="btn btn-wa" href="#" data-wa="Hola, quisiera pedir un presupuesto."><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>WhatsApp</a>
+  </div>
 
-  <!-- Íconos reutilizables -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="i-tel" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></symbol>
     <symbol id="i-wa" viewBox="0 0 24 24"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.5 0 .1 5.4.1 12c0 2.1.5 4.2 1.6 6L0 24l6.2-1.6a12 12 0 0 0 5.8 1.5c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.4zM12 21.9a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 0 1 12 2.1c2.7 0 5.2 1 7 2.9a9.9 9.9 0 0 1 2.9 7c0 5.5-4.5 9.9-9.9 9.9zm5.5-7.4c-.3-.1-1.8-.9-2.1-1-.3-.1-.5-.1-.7.2l-.9 1.2c-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.7-1.7-2-.2-.3 0-.5.1-.6l.5-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/></symbol>
@@ -398,14 +533,39 @@
 
   <script>
     const WA = '59892327798';
+    const waUrl = t => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(t);
+
     document.querySelectorAll('[data-wa]').forEach(a => {
-      a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(a.dataset.wa);
+      a.href = waUrl(a.dataset.wa);
       a.target = '_blank';
       a.rel = 'noopener';
     });
+
+    // "Consultar" en cada servicio: preselecciona el servicio en el formulario
+    document.querySelectorAll('[data-serv]').forEach(a => {
+      a.href = '#presupuesto';
+      a.addEventListener('click', () => {
+        document.getElementById('f-serv').value = a.dataset.serv;
+        setTimeout(() => document.getElementById('f-zona').focus({preventScroll:true}), 400);
+      });
+    });
+
+    function enviar(e){
+      e.preventDefault();
+      const serv = document.getElementById('f-serv').value;
+      const zona = document.getElementById('f-zona').value.trim();
+      const desc = document.getElementById('f-desc').value.trim();
+      let msg = 'Hola, quisiera pedir un presupuesto.\n\nServicio: ' + serv + '\nZona: ' + zona;
+      if (desc) msg += '\nDetalle: ' + desc;
+      window.open(waUrl(msg), '_blank', 'noopener');
+      return false;
+    }
+
+    const menu = document.getElementById('menu');
+    document.querySelector('.hamb').addEventListener('click', () => menu.classList.toggle('abierto'));
+    menu.addEventListener('click', () => menu.classList.remove('abierto'));
+
     document.getElementById('anio').textContent = new Date().getFullYear();
-    const cab = document.getElementById('cabecera');
-    addEventListener('scroll', () => cab.classList.toggle('fijo', scrollY > 80));
   </script>
 </body>
 </html>
