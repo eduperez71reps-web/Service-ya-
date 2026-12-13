@@ -4,6 +4,6 @@
 <rect x="96" y="112" width="16" height="80" fill="#7a5a3c"/>
 <circle cx="104" cy="96" r="46" fill="#3f8a4e"/><circle cx="74" cy="116" r="30" fill="#4c9a59"/><circle cx="134" cy="114" r="32" fill="#4c9a59"/>
 <rect x="190" y="138" width="120" height="50" rx="22" fill="#3f8a4e"/><rect x="190" y="138" width="120" height="14" rx="7" fill="#4c9a59"/>
-<g transform="translate(300 72) rotate(28)"><rect x="-5" y="0" width="10" height="70" rx="5" fill="#0e2338"/><rect x="11" y="0" width="10" height="70" rx="5" fill="#0e2338" transform="rotate(-18 16 0)"/><path d="M-4 0l6-62 6 62z" fill="#c8d2dc"/><path d="M14 0l14-60 0 60z" fill="#aeb9c5" transform="rotate(-18 16 0)"/><circle cx="6" cy="2" r="6" fill="#e9a23b"/></g>
-<g fill="#e9a23b"><circle cx="58" cy="196" r="6"/><circle cx="244" cy="200" r="5"/><circle cx="350" cy="206" r="6"/></g>
+<g transform="translate(300 72) rotate(28)"><rect x="-5" y="0" width="10" height="70" rx="5" fill="#022d5a"/><rect x="11" y="0" width="10" height="70" rx="5" fill="#022d5a" transform="rotate(-18 16 0)"/><path d="M-4 0l6-62 6 62z" fill="#c8d2dc"/><path d="M14 0l14-60 0 60z" fill="#aeb9c5" transform="rotate(-18 16 0)"/><circle cx="6" cy="2" r="6" fill="#ff6803"/></g>
+<g fill="#ff6803"><circle cx="58" cy="196" r="6"/><circle cx="244" cy="200" r="5"/><circle cx="350" cy="206" r="6"/></g>
 </svg>

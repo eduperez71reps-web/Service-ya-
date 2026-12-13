@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240"><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaf0f6"/><stop offset="1" stop-color="#dde6ef"/></linearGradient></defs><rect width="400" height="240" fill="url(#bg)"/>
 <rect x="0" y="200" width="400" height="40" fill="#c9d5e1"/>
 <rect x="30" y="30" width="230" height="170" fill="#f7f9fb"/>
-<path d="M30 30h120v170H30z" fill="#e9a23b" opacity=".85"/>
-<path d="M150 30c6 20-6 30 0 50s-6 30 0 50 -4 40 0 70" fill="none" stroke="#e9a23b" stroke-width="6" opacity=".85"/>
-<g transform="translate(176 54)"><rect x="0" y="0" width="76" height="34" rx="8" fill="#e9a23b"/><rect x="0" y="0" width="76" height="34" rx="8" fill="none" stroke="#c9821c" stroke-width="3"/><path d="M76 17h14v34h-50v26" fill="none" stroke="#0e2338" stroke-width="7" stroke-linejoin="round"/><rect x="32" y="76" width="16" height="56" rx="6" fill="#163352"/></g>
-<g transform="translate(286 128)"><path d="M0 12h76l-8 72H8z" fill="#163352"/><ellipse cx="38" cy="12" rx="38" ry="10" fill="#0e2338"/><ellipse cx="38" cy="12" rx="30" ry="6" fill="#e9a23b"/><path d="M8 46h64" stroke="#e9a23b" stroke-width="8"/><path d="M4 12c0-30 68-30 68 0" fill="none" stroke="#8a9bb0" stroke-width="4"/></g>
+<path d="M30 30h120v170H30z" fill="#ff6803" opacity=".85"/>
+<path d="M150 30c6 20-6 30 0 50s-6 30 0 50 -4 40 0 70" fill="none" stroke="#ff6803" stroke-width="6" opacity=".85"/>
+<g transform="translate(176 54)"><rect x="0" y="0" width="76" height="34" rx="8" fill="#ff6803"/><rect x="0" y="0" width="76" height="34" rx="8" fill="none" stroke="#d95400" stroke-width="3"/><path d="M76 17h14v34h-50v26" fill="none" stroke="#022d5a" stroke-width="7" stroke-linejoin="round"/><rect x="32" y="76" width="16" height="56" rx="6" fill="#0b3d73"/></g>
+<g transform="translate(286 128)"><path d="M0 12h76l-8 72H8z" fill="#0b3d73"/><ellipse cx="38" cy="12" rx="38" ry="10" fill="#022d5a"/><ellipse cx="38" cy="12" rx="30" ry="6" fill="#ff6803"/><path d="M8 46h64" stroke="#ff6803" stroke-width="8"/><path d="M4 12c0-30 68-30 68 0" fill="none" stroke="#8a9bb0" stroke-width="4"/></g>
 </svg>
