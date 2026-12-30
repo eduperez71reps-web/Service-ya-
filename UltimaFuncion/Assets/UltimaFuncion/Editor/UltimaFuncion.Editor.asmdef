@@ -1,0 +1,17 @@
+{
+    "name": "UltimaFuncion.Editor",
+    "rootNamespace": "UltimaFuncion.EditorHerramientas",
+    "references": [
+        "UltimaFuncion.Nucleo",
+        "UltimaFuncion.Juego",
+        "UltimaFuncion.Controles",
+        "UltimaFuncion.Interfaz",
+        "Unity.InputSystem",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "autoReferenced": false,
+    "noEngineReferences": false
+}

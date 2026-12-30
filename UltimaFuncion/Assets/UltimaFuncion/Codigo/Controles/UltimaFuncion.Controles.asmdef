@@ -1,0 +1,11 @@
+{
+    "name": "UltimaFuncion.Controles",
+    "rootNamespace": "UltimaFuncion.Controles",
+    "references": [
+        "UltimaFuncion.Juego",
+        "Unity.InputSystem",
+        "UnityEngine.UI"
+    ],
+    "autoReferenced": false,
+    "noEngineReferences": false
+}

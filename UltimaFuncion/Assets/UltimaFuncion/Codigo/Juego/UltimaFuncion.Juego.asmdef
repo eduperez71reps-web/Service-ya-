@@ -1,0 +1,9 @@
+{
+    "name": "UltimaFuncion.Juego",
+    "rootNamespace": "UltimaFuncion.Juego",
+    "references": [
+        "UltimaFuncion.Nucleo"
+    ],
+    "autoReferenced": false,
+    "noEngineReferences": false
+}

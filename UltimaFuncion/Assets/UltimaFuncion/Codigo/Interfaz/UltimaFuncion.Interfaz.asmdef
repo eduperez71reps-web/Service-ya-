@@ -1,0 +1,11 @@
+{
+    "name": "UltimaFuncion.Interfaz",
+    "rootNamespace": "UltimaFuncion.Interfaz",
+    "references": [
+        "UltimaFuncion.Nucleo",
+        "UltimaFuncion.Juego",
+        "UnityEngine.UI"
+    ],
+    "autoReferenced": false,
+    "noEngineReferences": false
+}
